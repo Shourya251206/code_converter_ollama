@@ -1,5 +1,18 @@
 # Code Converter Web App
 
+Translate folders of code locally with CodeLlama and Ollama. Preview files before downloading a ZIP.
+
+[Explore the sample walkthrough ↗](https://shourya251206.github.io/Shourya251206/#local)
+
+![Illustrative example using sample data](https://raw.githubusercontent.com/Shourya251206/Shourya251206/main/local.gif)
+
+```mermaid
+flowchart LR
+    Folder --> CodeLlama --> Preview --> ZIP
+```
+
+
+
 ## Features
 - Upload a folder of code files
 - Convert code to another language using CodeLlama via Ollama
